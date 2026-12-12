@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "studyvault-tutor",
+  "version": "1.0.0",
+  "description": "Build an Obsidian StudyVault from documents or code, then study with source-grounded quizzes and portable concept-level progress.",
+  "license": "MIT"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "StudyVault Tutor"
+  short_description: "Build Obsidian vaults and quiz from your sources"
+  default_prompt: "Use $studyvault-tutor to turn these materials into a StudyVault and start a diagnostic quiz."
